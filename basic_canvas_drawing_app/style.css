@@ -1,0 +1,46 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #f2f2f2;
+    margin: 20px;
+}
+
+h1 {
+    color: #333333;
+}
+
+.toolbar {
+    background-color: white;
+    padding: 15px;
+    margin: 15px auto;
+    width: fit-content;
+    border: 1px solid #cccccc;
+}
+
+label {
+    margin-left: 10px;
+}
+
+button, select, input {
+    margin: 5px;
+    padding: 5px;
+}
+
+button {
+    background-color: #333333;
+    color: white;
+    border: none;
+    cursor: pointer;
+    padding: 8px 12px;
+}
+
+button:hover {
+    background-color: #555555;
+}
+
+canvas {
+    background-color: white;
+    border: 2px solid #333333;
+    cursor: crosshair;
+    max-width: 100%;
+}
